@@ -33,6 +33,9 @@ C'est Prowlarr qui va _automatiquement_ configurer l'indexeur dans Radarr et Son
 
 <img src="https://i.ibb.co/NZdg8MC/Radarr-API.png">
 
+Dorénavant, tu peux ajouter les sites d'index directement dans Prowlarr et il va les configurer dans Sonarr et Radarr à ta place
+Si tu veux forcer la synchronisation, tu peux aller dans la partie système puis task pour executer le **Application Indexer Sync**
+
 ### Ajouter Sonarr et Radarr dans Prowlarr
 
 Aller dans le menu Apps dans Prowdarr
