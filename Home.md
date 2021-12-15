@@ -23,7 +23,7 @@
 
 ### Récupérer l'url et l'api de Sonarr et Radarr
 
-C'est Prowlarr qui va _automatiquement _configurer l'indexeur dans Radarr et Sonarr grace à l'API.
+C'est Prowlarr qui va _automatiquement_ configurer l'indexeur dans Radarr et Sonarr grace à l'API.
 
  *  Api de Sonarr:
 
